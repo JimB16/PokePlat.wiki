@@ -2,6 +2,15 @@ Welcome to the PokePlat wiki!
 
 - Functions in the repository that I understand partly (search labels in the files)
   - arm9.s
+    - Bios_WaitByLoop: @ 2000522
+    - Bios_CpuSet: @ 2000570
+    - entry_point: @ 2000800
+    - FillMemory: @ 2000954
+    - start: @ 2000c88
+    - LoadOverlay: @ 2006590
+    - LoadFromNARC: @ 2006aa4
+    - SetPRNGSeed: @ 201d2dc
+    - PRNG: @ 201d2e8
     - DecryptPkmnData: @ 201d5d4
     - Call_DecryptPkmnData: @ 201d600
     - DecryptPkmnData_IterationStep: @ 201d608
