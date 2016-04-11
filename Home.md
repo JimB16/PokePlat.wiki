@@ -5,7 +5,19 @@ Welcome to the PokePlat wiki!
     - DecryptPkmnData: @ 201d5d4
     - Call_DecryptPkmnData: @ 201d600
     - DecryptPkmnData_IterationStep: @ 201d608
+    - GetMapMatrix: @ 203a060
+    - GetMapTexts: @ 203a088
+    - GetMapScripts: @ 203a09c
+    - GetMapMusicDay: @ 203a0c4
+    - GetMapMusicNight: @ 203a0d8
+    - GetMapName: @ 203a138
+    - ScriptHandler: @ 203e778
     - ScriptHandler_LoadHWord: @ 203e838
+    - ScriptHandler_LoadWord: @ 203e850
+    - Call_GetMapTexts: @ 203f110
+    - ScriptHandler_CheckLoadParameter: @ 203f118
+    - ScriptHandler_CheckSaveParameter: @ 203f150
+    - SetFlag: @ 203f19c
     - ScriptCmd_GivePokemon: @ 204cffc
     - LoadFromNARC_PlPersonal: @ 20781f8
     - Call_DecryptPkmnData2: @ 207822c
