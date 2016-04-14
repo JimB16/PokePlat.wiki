@@ -1,6 +1,6 @@
 Welcome to the PokePlat wiki!
 
-- Functions in the repository that I understand partly (search labels in the files)
+- Functions in the repository that I gave a name (search for the labels in the files)
   - arm9.s
     - Bios_WaitByLoop: @ 2000522
     - Bios_CpuSet: @ 2000570
@@ -33,6 +33,7 @@ Welcome to the PokePlat wiki!
     - Call_DecryptPkmnData3: @ 2078234
     - CalcPokemonChecksum: @ 207823c
     - Division: @ 20e1f6c
+    - IRQHandler: @ 1ff8000
 - JumpTables
   - arm9.s
     - JumpTable_ScriptHandler
