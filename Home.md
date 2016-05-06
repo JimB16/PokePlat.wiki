@@ -38,7 +38,7 @@ Welcome to the PokePlat wiki!
   - arm9.s
     - JumpTable_ScriptHandler
 
-Overlay uss
+Overlay uses:
 - MainMenu: 0x61, 
 - Diary: 0x39, 0x51
 - Overworld: 0x5, 0x6, 0x7, 0x19, 0x1a
