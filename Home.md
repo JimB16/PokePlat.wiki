@@ -38,5 +38,10 @@ Welcome to the PokePlat wiki!
   - arm9.s
     - JumpTable_ScriptHandler
 
+Overlay uss
+- MainMenu: 0x61, 
+- Diary: 0x39, 0x51
+- Overworld: 0x5, 0x6, 0x7, 0x19, 0x1a
+- Battle: 0x10, 0x15, 0xb (Selection: 0xe; Execute: 0xc)
 
 Some articles about the functions and structure of the "Pokemon Platinum"-Rom:
